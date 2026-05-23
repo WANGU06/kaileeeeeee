@@ -1,0 +1,184 @@
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background-color: #fcf8f6;
+    color: #3f3131;
+}
+
+.site-header .navbar {
+    background-color: #fff7f3 !important;
+}
+
+.brand-logo {
+    width: 46px;
+    height: 46px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.navbar-brand span {
+    font-weight: 700;
+    color: #7b2741;
+}
+
+.navbar-nav .nav-link {
+    font-weight: 500;
+    margin-left: 0.35rem;
+    color: #5d4747;
+}
+
+.navbar-nav .nav-link.active {
+    color: #7b2741 !important;
+}
+
+/* home hero */
+.hero-home {
+    min-height: 62vh;
+    display: flex;
+    align-items: center;
+    background-image:
+        linear-gradient(rgba(252, 248, 246, 0.9), rgba(252, 248, 246, 0.94)),
+        url("../images/kailees-joint-logo.jpeg");
+    background-repeat: no-repeat, no-repeat;
+    background-position: center, right 12% center;
+    background-size: cover, 330px;
+    padding: 4.2rem 0 4.8rem;
+}
+
+.hero-box {
+    background: rgba(255, 255, 255, 0.78);
+    border: 1px solid #ecd8d4;
+    border-radius: 14px;
+    padding: 2rem 2.1rem 1.8rem;
+    max-width: 560px;
+    box-shadow: 0 8px 20px rgba(90, 54, 54, 0.06);
+}
+
+.hero-copy-small {
+    font-size: 1.05rem;
+    max-width: 470px;
+}
+
+.home-block {
+    padding-top: 3.6rem !important;
+}
+
+.page-banner {
+    padding: 3.8rem 0 2.7rem;
+    background-image:
+        linear-gradient(rgba(255, 243, 238, 0.95), rgba(255, 243, 238, 0.95)),
+        url("../images/kailees-joint-logo.jpeg");
+    background-repeat: no-repeat, no-repeat;
+    background-position: center, right 10% center;
+    background-size: cover, 220px;
+}
+
+.page-banner-small {
+    padding-bottom: 2.2rem;
+}
+
+.small-banner-copy {
+    max-width: 540px;
+    color: #624b4b;
+}
+
+.info-box {
+    background-color: #ffffff;
+    border: 1px solid #ead9d6;
+    border-radius: 12px;
+    box-shadow: 0 7px 18px rgba(70, 45, 45, 0.05);
+}
+
+.info-box .card-body {
+    padding: 1.3rem 1.35rem;
+}
+
+.info-box-soft {
+    background-color: #fff2ed;
+}
+
+.slightly-off-card {
+    margin-top: 0.2rem;
+}
+
+.about-side-box {
+    padding-bottom: 1.8rem;
+}
+
+.mini-logo {
+    width: 92px;
+    border-radius: 10px;
+    margin-top: 0.3rem;
+}
+
+.map-placeholder {
+    min-height: 210px;
+    border: 2px dashed #d4b5b5;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fffaf8;
+    text-align: center;
+    color: #7b2741;
+    font-weight: 600;
+}
+
+.hours-box {
+    margin-top: 0.2rem;
+}
+
+.simple-list {
+    padding-left: 1rem;
+    margin-bottom: 0;
+}
+
+.simple-list li {
+    margin-bottom: 0.45rem;
+}
+
+.site-footer {
+    background-color: #f1e3df;
+    border-top: 1px solid #e2cfca;
+}
+
+.site-footer a {
+    color: #6f2740;
+    text-decoration: none;
+}
+
+.menu-link-btn {
+    margin: 0 0.35rem;
+}
+
+.footer-links a {
+    display: inline-block;
+    margin-right: 0.8rem;
+    margin-bottom: 0.35rem;
+}
+
+@media (max-width: 991px) {
+    .hero-home {
+        background-position: center, center bottom;
+        background-size: cover, 250px;
+        min-height: 54vh;
+    }
+
+    .hero-box {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 767px) {
+    .hero-home {
+        padding: 3.4rem 0 3.8rem;
+        background-size: cover, 190px;
+    }
+
+    .page-banner {
+        background-size: cover, 150px;
+    }
+
+    .navbar-nav .nav-link {
+        margin-left: 0;
+    }
+}
